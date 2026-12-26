@@ -2,17 +2,17 @@
 class Magrathea < Formula
   desc "Management for Nebula overlay networks: the agent, the CLI, the TUI and the web GUI"
   homepage "https://github.com/scm2342/magrathea"
-  version "0.54.0"
+  version "0.55.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/scm2342/magrathea/releases/download/v0.54.0/magrathea-0.54.0-darwin-arm64.tar.gz"
-      sha256 "415d4f242364d36db633ea4aa0a75fe762b597bb6b8f190edf5cf7db29a3f08b"
+      url "https://github.com/scm2342/magrathea/releases/download/v0.55.0/magrathea-0.55.0-darwin-arm64.tar.gz"
+      sha256 "42312c0bf738ff55a211cc80ad8f813b647a49df482e3f23fff695efcd87598a"
     end
     on_intel do
-      url "https://github.com/scm2342/magrathea/releases/download/v0.54.0/magrathea-0.54.0-darwin-amd64.tar.gz"
-      sha256 "f9a1ef681072210529039d75c7a82c57ae608e752e565a832bf05bd7e47078e1"
+      url "https://github.com/scm2342/magrathea/releases/download/v0.55.0/magrathea-0.55.0-darwin-amd64.tar.gz"
+      sha256 "e902c2c6fc75be5e31945d18311b5ea0e305a7aeeb2cf750d99861958eb40f21"
     end
   end
 
